@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "book_vsilla", "book_vsilla\book_vsilla.csproj", "{36409EA1-9DEA-4677-B973-E6AE65F3CA6B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "whateLogin.domain", "whateLogin.domain\whateLogin.domain.csproj", "{6A5B821B-DBE9-4A03-B758-61F4DD8BC227}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "whateLogin-Applcation", "whateLogin-Applcation\whateLogin-Applcation.csproj", "{9185F27C-B411-4933-945D-E5EAE6622F31}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "whatelogin-infostracure", "whatelogin-infostracure\whatelogin-infostracure.csproj", "{D924708E-AACC-43A0-8B46-98F7BDE9FD61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{36409EA1-9DEA-4677-B973-E6AE65F3CA6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{36409EA1-9DEA-4677-B973-E6AE65F3CA6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{36409EA1-9DEA-4677-B973-E6AE65F3CA6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{36409EA1-9DEA-4677-B973-E6AE65F3CA6B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6A5B821B-DBE9-4A03-B758-61F4DD8BC227}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A5B821B-DBE9-4A03-B758-61F4DD8BC227}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A5B821B-DBE9-4A03-B758-61F4DD8BC227}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A5B821B-DBE9-4A03-B758-61F4DD8BC227}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9185F27C-B411-4933-945D-E5EAE6622F31}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9185F27C-B411-4933-945D-E5EAE6622F31}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9185F27C-B411-4933-945D-E5EAE6622F31}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9185F27C-B411-4933-945D-E5EAE6622F31}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D924708E-AACC-43A0-8B46-98F7BDE9FD61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D924708E-AACC-43A0-8B46-98F7BDE9FD61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D924708E-AACC-43A0-8B46-98F7BDE9FD61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D924708E-AACC-43A0-8B46-98F7BDE9FD61}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9BC58FD0-C291-44F3-A19E-F08805E1F521}
+	EndGlobalSection
+EndGlobal

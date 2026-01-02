@@ -1,0 +1,16 @@
+﻿<form asp-controller="Booking" asp-action="CreateBooking" method="post">
+    <input type="hidden" name="VillaId" value="@Model.Id" />
+
+    <div class="row">
+        <div class="col-md-6">
+            <label> Date of check in</label>
+            <input type="date" name="CheckInDate" class="form-control" required />
+        </div>
+        <div class="col-md-6">
+            <label> Date of check out</label>
+            <input type="date" name="CheckOutDate" class="form-control" required />
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-3">احجز الآن</button>
+</form>
